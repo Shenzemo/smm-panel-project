@@ -1,6 +1,6 @@
 document.addEventListener('DOMContentLoaded', () => {
     const token = localStorage.getItem('token');
-    const API_BASE_URL = 'http://localhost:3000';
+    const API_BASE_URL = 'https://smm-panel-project.onrender.com'; // <-- Paste your Render URL here
     const path = window.location.pathname.split("/").pop();
 
     // Auth check and UI update
@@ -163,4 +163,5 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         });
     }
+
 });
